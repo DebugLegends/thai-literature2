@@ -1,0 +1,69 @@
+body{
+    background-color:brown;
+
+}
+
+.navbar {
+    background-color:darkgoldenrod;
+    color:whitesmoke;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+
+    
+}
+
+.logo{
+    font-size: 1.5 rem;
+    font-weight: none;
+    gap: 1.5rem;
+
+}
+
+.nav-links{
+    display: flex;
+    list-style:none ;
+
+    gap: 1.5rem;
+
+}
+.nav-links a{
+
+    color:rgb(255, 255, 63);
+    text-decoration: none;
+    transition: 1rem;
+
+    
+}
+.nav-links a:hover{
+    color:wheat;
+    font-size:1.1rem;
+}
+.container{
+    background-color:burlywood;
+    width: 75%;
+    margin-top: 50px;
+    margin-left:auto;
+    margin-right: auto;
+    border-top: solid yellow;
+    border-left: solid yellow;
+    border-right: solid yellow;
+    border-bottom: solid yellow;
+
+    border-radius: 100px;
+    padding: 50px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: brown;
+}
+.roll{
+    float:center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dropdown-menu {
+  margin-left: 20px;
+}
